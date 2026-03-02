@@ -13,7 +13,7 @@ const todoSlice = createSlice({
         addTodo:(state, action) =>{
             const todo = {
                 id:nanoid(),
-                tittle:action.payload
+                title:action.payload
             }
             state.todos.push(todo)
         },
